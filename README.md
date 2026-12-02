@@ -1,3 +1,11 @@
 # Лабораторные работы по PHP
 
-Первая работа — сайт `schoola.loc` с текущей датой и приветствием по времени суток. Исходный код и объяснение находятся в папке `schoola.loc`.
+Готовые проекты сайта `schoola.loc` для Open Server. Каждая работа сохранена отдельным коммитом.
+
+| Работа | Исходники | Скачать архив |
+| --- | --- | --- |
+| PHP-10: дата и приветствие | [schoola.loc](./schoola.loc/) | — |
+| PHP-11: размер POST и динамическое меню | [PHP-11](./PHP-11/) | [PHP-11.zip](https://github.com/Apch1ck/schoola-php-labs/raw/refs/heads/main/PHP-11.zip) |
+| PHP-12: таблица и меню через функции | [PHP-12](./PHP-12/) | [PHP-12.zip](https://github.com/Apch1ck/schoola-php-labs/raw/refs/heads/main/PHP-12.zip) |
+
+Чтобы запустить работу, распакуйте её архив, скопируйте папку `schoola.loc` в `C:\OSPanel\home\`, запустите Open Server и откройте [http://schoola.loc/](http://schoola.loc/). В каждом архиве есть README с объяснением для защиты.

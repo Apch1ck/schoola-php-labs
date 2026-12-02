@@ -1,0 +1,72 @@
+<?php
+require __DIR__ . '/inc/cookie.inc.php';
+require __DIR__ . '/inc/headers.inc.php';
+define('PATH_LOG', 'path.log');
+require __DIR__ . '/inc/log.inc.php';
+?>
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>
+    <?=$title?>
+  </title>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" type="text/css" href="inc/style.css" />
+</head>
+
+<body>
+
+  <div id="header">
+    <!-- Верхняя часть страницы -->
+    <img src="logo.svg" width="187" height="29" alt="Наш логотип" class="logo" />
+    <span class="slogan">обо всём сразу</span>
+    <!-- Верхняя часть страницы -->
+  </div>
+
+  <div id="content">
+    <!-- Заголовок -->
+    <h1><?= $header?></h1>
+    <!-- Заголовок -->
+    <!-- Область основного контента -->
+    <div class="visit-message">
+      <?php if ($isFirstVisit): ?>
+        <p>Спасибо, что зашли на огонек</p>
+      <?php else: ?>
+        <p>Вы зашли к нам <?= $visitCounter ?> раз</p>
+        <?php if ($lastVisit !== ''): ?>
+          <p>Последнее посещение: <?= htmlspecialchars($lastVisit, ENT_QUOTES, 'UTF-8') ?></p>
+        <?php endif; ?>
+      <?php endif; ?>
+    </div>
+    <?php 
+      include 'inc/routing.inc.php'; 
+    ?>
+    <!-- Область основного контента -->
+  </div>
+  <div id="nav">
+    <!-- Навигация -->
+    <h2>Навигация по сайту</h2>
+    <ul>
+      <li><a href='index.php'>Домой</a>
+      </li>
+      <li><a href='index.php?id=contact'>Контакты</a>
+      </li>
+      <li><a href='index.php?id=about'>О нас</a>
+      </li>
+      <li><a href='index.php?id=info'>Информация</a>
+      </li>
+      <li><a href='index.php?id=gbook'>Гостевая книга</a>
+      </li>
+      <li><a href='index.php?id=log'>Журнал посещений</a></li>
+    </ul>
+    <!-- Навигация -->
+  </div>
+  <div id="footer">
+    <!-- Нижняя часть страницы -->
+    &copy; Супер-мега сайт, 2000 &ndash; <?= date('Y')?>
+      <!-- Нижняя часть страницы -->
+  </div>
+</body>
+
+</html>
